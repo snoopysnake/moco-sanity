@@ -37,9 +37,14 @@ export const coachesType = defineType({
       ],
     }),
     defineField({
+      name: 'wlCoach',
+      type: 'boolean',
+      title: 'Weightlifting Coach'
+    }),
+    defineField({
       name: 'headCoach',
       type: 'boolean',
-      title: 'Head Coach?'
+      title: 'Head Coach'
     }),
   ],
   initialValue: {
