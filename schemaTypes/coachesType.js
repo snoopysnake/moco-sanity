@@ -3,7 +3,7 @@ import {defineArrayMember, defineField, defineType} from 'sanity'
 export const coachesType = defineType({
   name: 'coaches',
   type: 'document',
-  title: 'Coaches',
+  title: 'Coach',
   fields: [
     defineField({
       name: 'name',
